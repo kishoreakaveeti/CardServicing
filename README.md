@@ -310,6 +310,7 @@ npm --prefix frontend run build
 
 ## Documentation Index
 
+- [Architecture governance baseline](docs/architecture-traceability.md) — Retrospective ADRs, reconstructed ASRs, as-built journey specifications, traceability and open architecture risks.
 - [End-to-End Debugging Journeys](docs/debugging-account-and-card.md) — Major banking, policy/RAG, identity and recovery flows with diagrams, ordered walkthroughs and a method-based generated breakpoint index. Refresh with `python scripts/generate_debugging_guide.py`; validate with `--check`.
 - [Architecture & Sequence Diagrams](docs/architecture.md) — Comprehensive multi-agent sequence diagrams, boundaries, and database layouts.
 - [Tool Catalogue & MCP](docs/tool-catalogue.md) — Catalogue compilation, tool definitions, and agent access policies.
